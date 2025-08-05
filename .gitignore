@@ -1,0 +1,26 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+.terraform.lock.hcl
+
+# Local .terraform directory
+.terraform/
+
+# Crash log files
+crash.log
+
+# Ignore any .tfvars files that might contain sensitive information
+*.tfvars
+
+# Ignore provider cache
+.terraform/providers/
+
+# Ignore .vscode folder
+.vscode/
+
+# Ignore .DS_Store on macOS
+.DS_Store
+
+# IgnoreThumbs.db on Windows
+Thumbs.db
